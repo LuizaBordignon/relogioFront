@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    transition: 0.3s;
+    text-align: center;
+    padding: 50px;
+    color: black;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode #clock {
+  background-color: #444;
+  border: 2px solid #bd2c08
+}
+
+.dark-mode button {
+    background-color: #bd2c08;
+}
+
+.dark-mode button:hover{
+    background-color: #882c2c;
+}
+
+#darkImage {
+  width: 500px;
+  
+  margin-top: 20px;
+  display: none; /* começa escondida */
+}
+
+.dark-mode #darkImage {
+  display: block; /* aparece no modo dark */
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#clock {
+    font-size: 48px;
+    color: rgb(0, 0, 0);
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #007BFF;
+    border-radius: 10px;
+    background-color: #7daecf;
+}
+button {
+    font-size: 20px;
+    padding: 10px 20px;
+    color: #fff;
+    background-color: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #494747;
+}
